@@ -1,0 +1,178 @@
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Background */
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: linear-gradient(
+        135deg,
+        #74ebd5,
+        #acb6e5,
+        #d8a7e8
+    );
+}
+
+/* Login Box */
+.login-container {
+    width: 400px;
+    padding: 40px 35px;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.90);
+
+    border: 4px solid transparent;
+    border-radius: 5px;
+
+    border-image: linear-gradient(
+        135deg,
+        #21c6c8,
+        #4779d1,
+        #c02cc7
+    ) 1;
+}
+
+/* Heading */
+h2 {
+    font-size: 28px;
+    font-weight: 600;
+    margin-bottom: 40px;
+    color: #222;
+}
+
+/* Input Box */
+.input-box {
+    text-align: left;
+    margin-bottom: 25px;
+}
+
+.input-box label {
+    font-size: 12px;
+    color: #555;
+}
+
+/* Input Field */
+.input-field {
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid #ccc;
+    padding: 10px 5px;
+}
+
+.input-field i {
+    color: #777;
+    font-size: 15px;
+    margin-right: 12px;
+}
+
+.input-field input {
+    width: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 13px;
+}
+
+.input-field:focus-within {
+    border-bottom: 1px solid #21bfc9;
+}
+
+/* Forgot Password */
+.forgot {
+    text-align: right;
+    margin: 30px 0;
+}
+
+.forgot a {
+    text-decoration: none;
+    font-size: 11px;
+    color: #777;
+}
+
+/* Login Button */
+.login-btn {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 30px;
+
+    background: linear-gradient(
+        to right,
+        #21c6c8,
+        #4779d1,
+        #b52acb
+    );
+
+    color: white;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.login-btn:hover {
+    opacity: 0.85;
+}
+
+/* Social Text */
+.or-text {
+    font-size: 12px;
+    color: #888;
+    margin: 35px 0 20px;
+}
+
+/* Social Icons */
+.social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.social-icons a {
+    width: 35px;
+    height: 35px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    border-radius: 50%;
+    color: white;
+    text-decoration: none;
+    font-size: 17px;
+}
+
+.facebook {
+    background: #3b5998;
+}
+
+.twitter {
+    background: #1da1f2;
+}
+
+.google {
+    background: #db4437;
+}
+
+/* Sign Up */
+.signup {
+    margin-top: 100px;
+}
+
+.signup p {
+    font-size: 12px;
+    color: #888;
+    margin-bottom: 15px;
+}
+
+.signup a {
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 600;
+    color: #333;
+}
