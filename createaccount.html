@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Create Account</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- Main Container -->
+    <div class="container">
+
+        <h1>Create Account</h1>
+
+        <form>
+
+            <div class="form-grid">
+
+                <!-- First Name -->
+                <div class="form-group">
+                    <label>First name *</label>
+                    <input type="text" required>
+                </div>
+
+                <!-- Last Name -->
+                <div class="form-group">
+                    <label>Last name</label>
+                    <input type="text">
+                </div>
+
+                <!-- Email -->
+                <div class="form-group full">
+                    <label>Email *</label>
+                    <input type="email" required>
+                </div>
+
+                <!-- Password -->
+                <div class="form-group">
+                    <label>Password *</label>
+                    <input type="password" required>
+                </div>
+
+                <!-- Confirm Password -->
+                <div class="form-group">
+                    <label>Confirm Password *</label>
+                    <input type="password" required>
+                </div>
+
+                <!-- Gender -->
+                <div class="form-group">
+                    <label>Gender</label>
+                    <div class="options">
+                        <label>
+                            <input type="radio" name="gender" value="Male">
+                            Male
+                        </label>
+
+                        <label>
+                            <input type="radio" name="gender" value="Female">
+                            Female
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Hobbies -->
+                <div class="form-group">
+                    <label>Hobbies</label>
+                    <div class="options hobbies">
+                        <label>
+                            <input type="checkbox" name="hobby" value="Music">
+                            Music
+                        </label>
+
+                        <label>
+                            <input type="checkbox" name="hobby" value="Sports">
+                            Sports
+                        </label>
+
+                        <label>
+                            <input type="checkbox" name="hobby" value="Travel">
+                            Travel
+                        </label>
+
+                        <label>
+                            <input type="checkbox" name="hobby" value="Movies">
+                            Movies
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Source of Income -->
+                <div class="form-group">
+                    <label>Source of Income</label>
+                    <select>
+                        <option>Employed</option>
+                        <option>Self-employed</option>
+                        <option>Business</option>
+                        <option>Student</option>
+                        <option>Other</option>
+                    </select>
+                </div>
+
+                <!-- Income -->
+                <div class="form-group">
+                    <label>Income</label>
+                    <div class="income-box">
+                        <input type="range" min="0" max="100" value="20"
+                               id="income">
+                        <span id="income-value">20K</span>
+                    </div>
+                </div>
+
+                <!-- Upload Profile Picture -->
+                <div class="form-group">
+                    <label>Upload Profile Picture</label>
+                    <input type="file" accept="image/*">
+                </div>
+
+                <!-- Age -->
+                <div class="form-group">
+                    <label>Age</label>
+                    <input type="number" value="18" min="1" max="100">
+                </div>
+
+                <!-- Bio -->
+                <div class="form-group full">
+                    <label>Bio</label>
+                    <textarea rows="4"></textarea>
+                </div>
+
+            </div>
+
+            <!-- Create Button -->
+            <div class="button-area">
+                <button type="submit">Create</button>
+            </div>
+
+        </form>
+
+    </div>
+
+    <!-- Income Slider Script -->
+    <script>
+        const income = document.getElementById("income");
+        const incomeValue = document.getElementById("income-value");
+
+        income.addEventListener("input", function() {
+            incomeValue.textContent = income.value + "K";
+        });
+    </script>
+
+</body>
+</html>
