@@ -1,0 +1,196 @@
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Page Background */
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #f5f2ef;
+    padding: 25px;
+}
+
+/* Main Form Container */
+.container {
+    width: 750px;
+    min-height: 800px;
+    background: #fff;
+    border: 7px solid #428b91;
+    border-radius: 15px;
+    padding: 25px 45px;
+}
+
+/* Heading */
+h1 {
+    text-align: center;
+    font-size: 30px;
+    font-weight: 400;
+    color: #333;
+    margin-bottom: 45px;
+}
+
+/* Form Grid */
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 35px;
+    row-gap: 28px;
+}
+
+/* Form Groups */
+.form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+/* Labels */
+.form-group > label {
+    color: #439b89;
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+/* Input Fields */
+.form-group input[type="text"],
+.form-group input[type="email"],
+.form-group input[type="password"],
+.form-group input[type="number"],
+.form-group select {
+    width: 100%;
+    height: 35px;
+    border: none;
+    border-bottom: 1px solid #ddd;
+    outline: none;
+    background: transparent;
+    font-size: 14px;
+    padding: 5px;
+}
+
+/* Focus Effect */
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-bottom: 2px solid #439b89;
+}
+
+/* Full Width Fields */
+.full {
+    grid-column: span 2;
+}
+
+/* Radio and Checkbox Options */
+.options {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    flex-wrap: wrap;
+    padding: 5px;
+}
+
+.options label {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 14px;
+    color: #444;
+    cursor: pointer;
+}
+
+/* Radio Buttons */
+input[type="radio"] {
+    accent-color: #439b89;
+}
+
+/* Checkboxes */
+input[type="checkbox"] {
+    accent-color: #439b89;
+    width: 14px;
+    height: 14px;
+    cursor: pointer;
+}
+
+/* Income Slider */
+.income-box {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.income-box input {
+    flex: 1;
+    accent-color: #439b89;
+    cursor: pointer;
+}
+
+.income-box span {
+    background: #269d87;
+    color: white;
+    padding: 7px 10px;
+    border-radius: 4px;
+    font-size: 13px;
+}
+
+/* File Upload */
+input[type="file"] {
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+/* Bio Textarea */
+textarea {
+    width: 100%;
+    height: 80px;
+    border: 1px solid #ddd;
+    outline: none;
+    padding: 10px;
+    resize: vertical;
+}
+
+/* Create Button */
+.button-area {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 35px;
+}
+
+button {
+    background: #269d87;
+    color: white;
+    border: none;
+    padding: 13px 25px;
+    border-radius: 5px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+/* Button Hover */
+button:hover {
+    background: #187c6c;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    .container {
+        width: 100%;
+        padding: 25px 20px;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .full {
+        grid-column: span 1;
+    }
+
+    .hobbies {
+        gap: 10px;
+    }
+}
